@@ -1,0 +1,21 @@
+{
+  "name": "alcovia-tool-layer",
+  "version": "1.0.0",
+  "description": "Safe tool execution HTTP service for the Alcovia AI assistant",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "luxon": "^3.5.0",
+    "zod": "^3.24.2",
+    "zod-to-json-schema": "^3.24.3"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0",
+    "vitest": "^3.0.5"
+  }
+}
